@@ -1,0 +1,23 @@
+@model Progetto_Adesso_Paolo.Models.MechanicViewModel
+@{
+    ViewData["Title"] = "Elimina Meccanico";
+}
+<h1>Elimina Meccanico</h1>
+
+<div class="alert alert-warning">Sei sicuro di voler procedere all'eliminazione di questo meccanico?</div>
+
+<dl class="row">
+    <dt class="col-sm-2">Name</dt>
+    <dd class="col-sm-10">@Model.Name</dd>
+    <dt class="col-sm-2">Certification</dt>
+    <dd class="col-sm-10">@Model.Certification</dd>
+    <dt class="col-sm-2">Phone</dt>
+    <dd class="col-sm-10">@Model.Phone</dd>
+</dl>
+
+<form asp-action="Delete" method="post">
+    <input type="hidden" asp-for="Id" />
+    <button type="submit" class="btn btn-danger">Elimina</button>
+    <a asp-action="Index" class="btn btn-secondary">Annulla</a>
+</form>
+

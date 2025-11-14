@@ -1,0 +1,55 @@
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Benvenuto in RepairShopPRO</h1>
+    <p class="lead mb-4" style="color: var(--text-secondary); font-size: 1.25rem;">Sistema di Gestione Officina Meccanica Professionale</p>
+</div>
+
+<div class="row g-4 mt-4">
+    <div class="col-md-4">
+        <div class="card h-100">
+            <div class="card-body text-center">
+                <div style="font-size: 3rem; margin-bottom: 1rem;">🏎️</div>
+                <h3 style="font-size: 1.25rem; font-weight: 600; margin-bottom: 1rem;">Gestione Veicoli</h3>
+                <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">Registra e gestisci tutti i veicoli dell'officina</p>
+                <a asp-controller="Vehicles" asp-action="Index" class="btn btn-primary w-100">Vai ai Veicoli</a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-4">
+        <div class="card h-100">
+            <div class="card-body text-center">
+                <div style="font-size: 3rem; margin-bottom: 1rem;">👨‍🔧</div>
+                <h3 style="font-size: 1.25rem; font-weight: 600; margin-bottom: 1rem;">Meccanici</h3>
+                <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">Gestisci i Meccanici e le loro certificazioni</p>
+                <a asp-controller="Mechanics" asp-action="Index" class="btn btn-primary w-100">Vai ai Meccanici</a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-4">
+        <div class="card h-100">
+            <div class="card-body text-center">
+                <div style="font-size: 3rem; margin-bottom: 1rem;">🛠️</div>
+                <h3 style="font-size: 1.25rem; font-weight: 600; margin-bottom: 1rem;">Ordini di Riparazione</h3>
+                <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">Crea e gestisci gli ordini di riparazione</p>
+                <a asp-controller="RepairOrders" asp-action="Index" class="btn btn-primary w-100">Vai agli Ordini di Riparazione</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="card mt-5">
+    <div class="card-body">
+        <h2 style="font-size: 1.5rem; font-weight: 600; margin-bottom: 1rem;">💡 Caratteristiche Principali</h2>
+        <ul style="list-style: none; padding: 0;">
+            <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--border-color);"><strong>✓</strong> Gestione completa anagrafica veicoli</li>
+            <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--border-color);"><strong>✓</strong> Gestione ordini di riparazione</li>
+            <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--border-color);"><strong>✓</strong> Assegnazione meccanici alle riparazioni</li>
+            <li style="padding: 0.5rem 0;"><strong>✓</strong> Interfaccia intuitiva e responsive</li>
+        </ul>
+    </div>
+</div>

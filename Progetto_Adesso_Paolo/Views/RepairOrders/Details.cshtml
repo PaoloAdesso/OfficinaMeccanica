@@ -1,0 +1,20 @@
+@model Progetto_Adesso_Paolo.Models.RepairOrderViewModel
+@{
+    ViewData["Title"] = "Dettagli Ordine di Riparazione";
+}
+<h1>Dettagli Ordine di Riparazione</h1>
+
+<dl class="row">
+    <dt class="col-sm-2">Date</dt>
+    <dd class="col-sm-10">@Model.DateOpened.ToString("g")</dd>
+    <dt class="col-sm-2">EstimatedCost</dt>
+    <dd class="col-sm-10">@Model.EstimatedCost</dd>
+    <dt class="col-sm-2">Vehicle Id</dt>
+    <dd class="col-sm-10">@Model.VehicleId</dd>
+    <dt class="col-sm-2">Mechanic Id</dt>
+    <dd class="col-sm-10">@Model.MechanicId</dd>
+</dl>
+
+<a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-primary">Edit</a>
+<a asp-action="Index" class="btn btn-secondary">Back</a>
+

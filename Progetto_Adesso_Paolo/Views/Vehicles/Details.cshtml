@@ -1,0 +1,23 @@
+﻿@model Progetto_Adesso_Paolo.Models.VehicleViewModel
+@{
+    ViewData["Title"] = "Dettagli Veicolo";
+}
+<h1>Dettagli Veicolo</h1>
+
+<div class="mb-2">
+    <strong>LicensePlate:</strong> @Model.LicensePlate
+</div>
+<div class="mb-2">
+    <strong>Manufacturer:</strong> @Model.Manufacturer
+</div>
+<div class="mb-2">
+    <strong>Model:</strong> @Model.Model
+</div>
+<div class="mb-2">
+    <strong>Year:</strong> @Model.Year
+</div>
+
+<a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-primary">Modifica</a>
+<a asp-action="Index" class="btn btn-secondary">Indietro</a>
+
+

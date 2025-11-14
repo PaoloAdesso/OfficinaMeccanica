@@ -1,0 +1,30 @@
+C:\Program Files\Notepadplus\VLC PlayNow\Progetto_Adesso_Paolo.BLL\bin\Debug\net8.0\Progetto_Adesso_Paolo.BLL.deps.json
+C:\Program Files\Notepadplus\VLC PlayNow\Progetto_Adesso_Paolo.BLL\bin\Debug\net8.0\Progetto_Adesso_Paolo.BLL.dll
+C:\Program Files\Notepadplus\VLC PlayNow\Progetto_Adesso_Paolo.BLL\bin\Debug\net8.0\Progetto_Adesso_Paolo.BLL.pdb
+C:\Program Files\Notepadplus\VLC PlayNow\Progetto_Adesso_Paolo.BLL\bin\Debug\net8.0\Progetto_Adesso_Paolo.DAL.dll
+C:\Program Files\Notepadplus\VLC PlayNow\Progetto_Adesso_Paolo.BLL\bin\Debug\net8.0\Progetto_Adesso_Paolo.DAL.pdb
+C:\Program Files\Notepadplus\VLC PlayNow\Progetto_Adesso_Paolo.BLL\obj\Debug\net8.0\Progetto_Adesso_Paolo.BLL.csproj.AssemblyReference.cache
+C:\Program Files\Notepadplus\VLC PlayNow\Progetto_Adesso_Paolo.BLL\obj\Debug\net8.0\Progetto_Adesso_Paolo.BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Program Files\Notepadplus\VLC PlayNow\Progetto_Adesso_Paolo.BLL\obj\Debug\net8.0\Progetto_Adesso_Paolo.BLL.AssemblyInfoInputs.cache
+C:\Program Files\Notepadplus\VLC PlayNow\Progetto_Adesso_Paolo.BLL\obj\Debug\net8.0\Progetto_Adesso_Paolo.BLL.AssemblyInfo.cs
+C:\Program Files\Notepadplus\VLC PlayNow\Progetto_Adesso_Paolo.BLL\obj\Debug\net8.0\Progetto_Adesso_Paolo.BLL.csproj.CoreCompileInputs.cache
+C:\Program Files\Notepadplus\VLC PlayNow\Progetto_Adesso_Paolo.BLL\obj\Debug\net8.0\Progetto.E49D14E3.Up2Date
+C:\Program Files\Notepadplus\VLC PlayNow\Progetto_Adesso_Paolo.BLL\obj\Debug\net8.0\Progetto_Adesso_Paolo.BLL.dll
+C:\Program Files\Notepadplus\VLC PlayNow\Progetto_Adesso_Paolo.BLL\obj\Debug\net8.0\refint\Progetto_Adesso_Paolo.BLL.dll
+C:\Program Files\Notepadplus\VLC PlayNow\Progetto_Adesso_Paolo.BLL\obj\Debug\net8.0\Progetto_Adesso_Paolo.BLL.pdb
+C:\Program Files\Notepadplus\VLC PlayNow\Progetto_Adesso_Paolo.BLL\obj\Debug\net8.0\ref\Progetto_Adesso_Paolo.BLL.dll
+C:\Users\Test-01\Desktop\PAOLO ADESSO\PROVA TEORICO PRATICA\Officina Meccanica\Progetto_Adesso_Paolo.BLL\bin\Debug\net8.0\Progetto_Adesso_Paolo.BLL.deps.json
+C:\Users\Test-01\Desktop\PAOLO ADESSO\PROVA TEORICO PRATICA\Officina Meccanica\Progetto_Adesso_Paolo.BLL\bin\Debug\net8.0\Progetto_Adesso_Paolo.BLL.dll
+C:\Users\Test-01\Desktop\PAOLO ADESSO\PROVA TEORICO PRATICA\Officina Meccanica\Progetto_Adesso_Paolo.BLL\bin\Debug\net8.0\Progetto_Adesso_Paolo.BLL.pdb
+C:\Users\Test-01\Desktop\PAOLO ADESSO\PROVA TEORICO PRATICA\Officina Meccanica\Progetto_Adesso_Paolo.BLL\bin\Debug\net8.0\Progetto_Adesso_Paolo.DAL.dll
+C:\Users\Test-01\Desktop\PAOLO ADESSO\PROVA TEORICO PRATICA\Officina Meccanica\Progetto_Adesso_Paolo.BLL\bin\Debug\net8.0\Progetto_Adesso_Paolo.DAL.pdb
+C:\Users\Test-01\Desktop\PAOLO ADESSO\PROVA TEORICO PRATICA\Officina Meccanica\Progetto_Adesso_Paolo.BLL\obj\Debug\net8.0\Progetto_Adesso_Paolo.BLL.csproj.AssemblyReference.cache
+C:\Users\Test-01\Desktop\PAOLO ADESSO\PROVA TEORICO PRATICA\Officina Meccanica\Progetto_Adesso_Paolo.BLL\obj\Debug\net8.0\Progetto_Adesso_Paolo.BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Test-01\Desktop\PAOLO ADESSO\PROVA TEORICO PRATICA\Officina Meccanica\Progetto_Adesso_Paolo.BLL\obj\Debug\net8.0\Progetto_Adesso_Paolo.BLL.AssemblyInfoInputs.cache
+C:\Users\Test-01\Desktop\PAOLO ADESSO\PROVA TEORICO PRATICA\Officina Meccanica\Progetto_Adesso_Paolo.BLL\obj\Debug\net8.0\Progetto_Adesso_Paolo.BLL.AssemblyInfo.cs
+C:\Users\Test-01\Desktop\PAOLO ADESSO\PROVA TEORICO PRATICA\Officina Meccanica\Progetto_Adesso_Paolo.BLL\obj\Debug\net8.0\Progetto_Adesso_Paolo.BLL.csproj.CoreCompileInputs.cache
+C:\Users\Test-01\Desktop\PAOLO ADESSO\PROVA TEORICO PRATICA\Officina Meccanica\Progetto_Adesso_Paolo.BLL\obj\Debug\net8.0\Progetto.E49D14E3.Up2Date
+C:\Users\Test-01\Desktop\PAOLO ADESSO\PROVA TEORICO PRATICA\Officina Meccanica\Progetto_Adesso_Paolo.BLL\obj\Debug\net8.0\Progetto_Adesso_Paolo.BLL.dll
+C:\Users\Test-01\Desktop\PAOLO ADESSO\PROVA TEORICO PRATICA\Officina Meccanica\Progetto_Adesso_Paolo.BLL\obj\Debug\net8.0\refint\Progetto_Adesso_Paolo.BLL.dll
+C:\Users\Test-01\Desktop\PAOLO ADESSO\PROVA TEORICO PRATICA\Officina Meccanica\Progetto_Adesso_Paolo.BLL\obj\Debug\net8.0\Progetto_Adesso_Paolo.BLL.pdb
+C:\Users\Test-01\Desktop\PAOLO ADESSO\PROVA TEORICO PRATICA\Officina Meccanica\Progetto_Adesso_Paolo.BLL\obj\Debug\net8.0\ref\Progetto_Adesso_Paolo.BLL.dll

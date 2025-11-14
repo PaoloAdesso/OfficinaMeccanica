@@ -1,0 +1,28 @@
+@model Progetto_Adesso_Paolo.Models.MechanicViewModel
+@{
+    ViewData["Title"] = "Create Mechanic";
+}
+<h1>Create Mechanic</h1>
+
+<form asp-action="Create" method="post">
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+    <div class="mb-3">
+        <label asp-for="Name" class="form-label"></label>
+        <input asp-for="Name" class="form-control" type="text" />
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <label asp-for="Certification" class="form-label"></label>
+        <input asp-for="Certification" class="form-control" type="text" />
+        <span asp-validation-for="Certification" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <label asp-for="Phone" class="form-label"></label>
+        <input asp-for="Phone" class="form-control" type="tel" />
+        <span asp-validation-for="Phone" class="text-danger"></span>
+    </div>
+    <button type="submit" class="btn btn-primary">Salva</button>
+    <a asp-action="Index" class="btn btn-secondary">Indietro</a>
+</form>
+
+<partial name="_ValidationScriptsPartial" />

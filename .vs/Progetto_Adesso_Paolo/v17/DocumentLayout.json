@@ -1,0 +1,514 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|c:\\users\\test-01\\desktop\\paolo adesso\\prova teorico pratica\\officina meccanica\\progetto_adesso_paolo\\controllers\\vehiclescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|solutionrelative:progetto_adesso_paolo\\controllers\\vehiclescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|c:\\users\\test-01\\desktop\\paolo adesso\\prova teorico pratica\\officina meccanica\\progetto_adesso_paolo\\controllers\\mechanicscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|solutionrelative:progetto_adesso_paolo\\controllers\\mechanicscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|c:\\users\\test-01\\desktop\\paolo adesso\\prova teorico pratica\\officina meccanica\\progetto_adesso_paolo\\controllers\\repairorderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|solutionrelative:progetto_adesso_paolo\\controllers\\repairorderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Progetto_Adesso_Paolo/True/SqlTable/dbo.Vehicles.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|c:\\users\\test-01\\desktop\\paolo adesso\\prova teorico pratica\\officina meccanica\\progetto_adesso_paolo\\models\\vehicleviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|solutionrelative:progetto_adesso_paolo\\models\\vehicleviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|c:\\users\\test-01\\desktop\\paolo adesso\\prova teorico pratica\\officina meccanica\\progetto_adesso_paolo\\views\\vehicles\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|solutionrelative:progetto_adesso_paolo\\views\\vehicles\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|c:\\users\\test-01\\desktop\\paolo adesso\\prova teorico pratica\\officina meccanica\\progetto_adesso_paolo\\views\\repairorders\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|solutionrelative:progetto_adesso_paolo\\views\\repairorders\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|c:\\users\\test-01\\desktop\\paolo adesso\\prova teorico pratica\\officina meccanica\\progetto_adesso_paolo\\views\\vehicles\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|solutionrelative:progetto_adesso_paolo\\views\\vehicles\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|c:\\users\\test-01\\desktop\\paolo adesso\\prova teorico pratica\\officina meccanica\\progetto_adesso_paolo\\views\\vehicles\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|solutionrelative:progetto_adesso_paolo\\views\\vehicles\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|c:\\users\\test-01\\desktop\\paolo adesso\\prova teorico pratica\\officina meccanica\\progetto_adesso_paolo\\views\\vehicles\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|solutionrelative:progetto_adesso_paolo\\views\\vehicles\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo.DAL\\Migrations\\20251110163402_initPaoloAdesso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Progetto_Adesso_Paolo.DAL\\Migrations\\20251110163402_initPaoloAdesso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|c:\\users\\test-01\\desktop\\paolo adesso\\prova teorico pratica\\officina meccanica\\progetto_adesso_paolo\\views\\repairorders\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|solutionrelative:progetto_adesso_paolo\\views\\repairorders\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|c:\\users\\test-01\\desktop\\paolo adesso\\prova teorico pratica\\officina meccanica\\progetto_adesso_paolo\\views\\repairorders\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|solutionrelative:progetto_adesso_paolo\\views\\repairorders\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|c:\\users\\test-01\\desktop\\paolo adesso\\prova teorico pratica\\officina meccanica\\progetto_adesso_paolo\\views\\repairorders\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|solutionrelative:progetto_adesso_paolo\\views\\repairorders\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|c:\\users\\test-01\\desktop\\paolo adesso\\prova teorico pratica\\officina meccanica\\progetto_adesso_paolo\\views\\repairorders\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|solutionrelative:progetto_adesso_paolo\\views\\repairorders\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|c:\\users\\test-01\\desktop\\paolo adesso\\prova teorico pratica\\officina meccanica\\progetto_adesso_paolo\\models\\repairorderviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|solutionrelative:progetto_adesso_paolo\\models\\repairorderviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|c:\\users\\test-01\\desktop\\paolo adesso\\prova teorico pratica\\officina meccanica\\progetto_adesso_paolo\\views\\vehicles\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|solutionrelative:progetto_adesso_paolo\\views\\vehicles\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|c:\\users\\test-01\\desktop\\paolo adesso\\prova teorico pratica\\officina meccanica\\progetto_adesso_paolo\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|solutionrelative:progetto_adesso_paolo\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|c:\\users\\test-01\\desktop\\paolo adesso\\prova teorico pratica\\officina meccanica\\progetto_adesso_paolo\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|solutionrelative:progetto_adesso_paolo\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|c:\\users\\test-01\\desktop\\paolo adesso\\prova teorico pratica\\officina meccanica\\progetto_adesso_paolo\\views\\mechanics\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|solutionrelative:progetto_adesso_paolo\\views\\mechanics\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|c:\\users\\test-01\\desktop\\paolo adesso\\prova teorico pratica\\officina meccanica\\progetto_adesso_paolo\\views\\mechanics\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|solutionrelative:progetto_adesso_paolo\\views\\mechanics\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|c:\\users\\test-01\\desktop\\paolo adesso\\prova teorico pratica\\officina meccanica\\progetto_adesso_paolo\\views\\mechanics\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|solutionrelative:progetto_adesso_paolo\\views\\mechanics\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|c:\\users\\test-01\\desktop\\paolo adesso\\prova teorico pratica\\officina meccanica\\progetto_adesso_paolo\\views\\mechanics\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|solutionrelative:progetto_adesso_paolo\\views\\mechanics\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|c:\\users\\test-01\\desktop\\paolo adesso\\prova teorico pratica\\officina meccanica\\progetto_adesso_paolo\\views\\mechanics\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|solutionrelative:progetto_adesso_paolo\\views\\mechanics\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|c:\\users\\test-01\\desktop\\paolo adesso\\prova teorico pratica\\officina meccanica\\progetto_adesso_paolo\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|solutionrelative:progetto_adesso_paolo\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|c:\\users\\test-01\\desktop\\paolo adesso\\prova teorico pratica\\officina meccanica\\progetto_adesso_paolo\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|solutionrelative:progetto_adesso_paolo\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|c:\\users\\test-01\\desktop\\paolo adesso\\prova teorico pratica\\officina meccanica\\progetto_adesso_paolo\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|solutionrelative:progetto_adesso_paolo\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|c:\\users\\test-01\\desktop\\paolo adesso\\prova teorico pratica\\officina meccanica\\progetto_adesso_paolo\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|solutionrelative:progetto_adesso_paolo\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|c:\\users\\test-01\\desktop\\paolo adesso\\prova teorico pratica\\officina meccanica\\progetto_adesso_paolo\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|solutionrelative:progetto_adesso_paolo\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|c:\\users\\test-01\\desktop\\paolo adesso\\prova teorico pratica\\officina meccanica\\progetto_adesso_paolo\\models\\mechanicviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD8C2584-F879-4827-A0DD-924F257A6240}|Progetto_Adesso_Paolo\\Progetto_Adesso_Paolo.csproj|solutionrelative:progetto_adesso_paolo\\models\\mechanicviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RepairOrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Controllers\\RepairOrdersController.cs",
+              "RelativeDocumentMoniker": "Progetto_Adesso_Paolo\\Controllers\\RepairOrdersController.cs",
+              "ToolTip": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Controllers\\RepairOrdersController.cs",
+              "RelativeToolTip": "Progetto_Adesso_Paolo\\Controllers\\RepairOrdersController.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAIA6wHEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:41:57.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VehiclesController.cs",
+              "DocumentMoniker": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Controllers\\VehiclesController.cs",
+              "RelativeDocumentMoniker": "Progetto_Adesso_Paolo\\Controllers\\VehiclesController.cs",
+              "ToolTip": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Controllers\\VehiclesController.cs",
+              "RelativeToolTip": "Progetto_Adesso_Paolo\\Controllers\\VehiclesController.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAIwFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:40:48.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MechanicsController.cs",
+              "DocumentMoniker": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Controllers\\MechanicsController.cs",
+              "RelativeDocumentMoniker": "Progetto_Adesso_Paolo\\Controllers\\MechanicsController.cs",
+              "ToolTip": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Controllers\\MechanicsController.cs",
+              "RelativeToolTip": "Progetto_Adesso_Paolo\\Controllers\\MechanicsController.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAADwvzwAAABqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:40:47.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "dbo.Vehicles [Dati]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Progetto_Adesso_Paolo/True/SqlTable/dbo.Vehicles.sql",
+              "ToolTip": "dbo.Vehicles [Dati]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-11-10T16:40:24.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "VehicleViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Models\\VehicleViewModel.cs",
+              "RelativeDocumentMoniker": "Progetto_Adesso_Paolo\\Models\\VehicleViewModel.cs",
+              "ToolTip": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Models\\VehicleViewModel.cs",
+              "RelativeToolTip": "Progetto_Adesso_Paolo\\Models\\VehicleViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:39:47.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20251110163402_initPaoloAdesso.cs",
+              "DocumentMoniker": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo.DAL\\Migrations\\20251110163402_initPaoloAdesso.cs",
+              "RelativeDocumentMoniker": "Progetto_Adesso_Paolo.DAL\\Migrations\\20251110163402_initPaoloAdesso.cs",
+              "ToolTip": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo.DAL\\Migrations\\20251110163402_initPaoloAdesso.cs",
+              "RelativeToolTip": "Progetto_Adesso_Paolo.DAL\\Migrations\\20251110163402_initPaoloAdesso.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:34:02.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Views\\Vehicles\\Create.cshtml",
+              "RelativeDocumentMoniker": "Progetto_Adesso_Paolo\\Views\\Vehicles\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Views\\Vehicles\\Create.cshtml",
+              "RelativeToolTip": "Progetto_Adesso_Paolo\\Views\\Vehicles\\Create.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAkwDwAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T16:07:15.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Views\\RepairOrders\\Create.cshtml",
+              "RelativeDocumentMoniker": "Progetto_Adesso_Paolo\\Views\\RepairOrders\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Views\\RepairOrders\\Create.cshtml",
+              "RelativeToolTip": "Progetto_Adesso_Paolo\\Views\\RepairOrders\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T15:52:27.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Views\\RepairOrders\\Details.cshtml",
+              "RelativeDocumentMoniker": "Progetto_Adesso_Paolo\\Views\\RepairOrders\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Views\\RepairOrders\\Details.cshtml",
+              "RelativeToolTip": "Progetto_Adesso_Paolo\\Views\\RepairOrders\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAUwAgAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T16:02:58.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Views\\Vehicles\\Details.cshtml",
+              "RelativeDocumentMoniker": "Progetto_Adesso_Paolo\\Views\\Vehicles\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Views\\Vehicles\\Details.cshtml",
+              "RelativeToolTip": "Progetto_Adesso_Paolo\\Views\\Vehicles\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T16:12:30.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Views\\Vehicles\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Progetto_Adesso_Paolo\\Views\\Vehicles\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Views\\Vehicles\\Edit.cshtml",
+              "RelativeToolTip": "Progetto_Adesso_Paolo\\Views\\Vehicles\\Edit.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABoAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T16:13:44.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Views\\Vehicles\\Index.cshtml",
+              "RelativeDocumentMoniker": "Progetto_Adesso_Paolo\\Views\\Vehicles\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Views\\Vehicles\\Index.cshtml",
+              "RelativeToolTip": "Progetto_Adesso_Paolo\\Views\\Vehicles\\Index.cshtml",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAE4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T16:14:45.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Views\\RepairOrders\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Progetto_Adesso_Paolo\\Views\\RepairOrders\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Views\\RepairOrders\\Delete.cshtml",
+              "RelativeToolTip": "Progetto_Adesso_Paolo\\Views\\RepairOrders\\Delete.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAUwAoAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T15:59:16.682Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Views\\RepairOrders\\Index.cshtml",
+              "RelativeDocumentMoniker": "Progetto_Adesso_Paolo\\Views\\RepairOrders\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Views\\RepairOrders\\Index.cshtml",
+              "RelativeToolTip": "Progetto_Adesso_Paolo\\Views\\RepairOrders\\Index.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAUwC0AAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T16:05:05.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RepairOrderViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Models\\RepairOrderViewModel.cs",
+              "RelativeDocumentMoniker": "Progetto_Adesso_Paolo\\Models\\RepairOrderViewModel.cs",
+              "ToolTip": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Models\\RepairOrderViewModel.cs",
+              "RelativeToolTip": "Progetto_Adesso_Paolo\\Models\\RepairOrderViewModel.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwAQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:28:37.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Views\\RepairOrders\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Progetto_Adesso_Paolo\\Views\\RepairOrders\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Views\\RepairOrders\\Edit.cshtml",
+              "RelativeToolTip": "Progetto_Adesso_Paolo\\Views\\RepairOrders\\Edit.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAUwA0AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T16:03:40.124Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Views\\Vehicles\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Progetto_Adesso_Paolo\\Views\\Vehicles\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Views\\Vehicles\\Delete.cshtml",
+              "RelativeToolTip": "Progetto_Adesso_Paolo\\Views\\Vehicles\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T16:10:25.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Progetto_Adesso_Paolo\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Progetto_Adesso_Paolo\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T16:16:34.608Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Progetto_Adesso_Paolo\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Progetto_Adesso_Paolo\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T16:16:33.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Views\\Mechanics\\Index.cshtml",
+              "RelativeDocumentMoniker": "Progetto_Adesso_Paolo\\Views\\Mechanics\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Views\\Mechanics\\Index.cshtml",
+              "RelativeToolTip": "Progetto_Adesso_Paolo\\Views\\Mechanics\\Index.cshtml",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAACsAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T15:49:18.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Views\\Mechanics\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Progetto_Adesso_Paolo\\Views\\Mechanics\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Views\\Mechanics\\Edit.cshtml",
+              "RelativeToolTip": "Progetto_Adesso_Paolo\\Views\\Mechanics\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T15:47:49.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Views\\Mechanics\\Details.cshtml",
+              "RelativeDocumentMoniker": "Progetto_Adesso_Paolo\\Views\\Mechanics\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Views\\Mechanics\\Details.cshtml",
+              "RelativeToolTip": "Progetto_Adesso_Paolo\\Views\\Mechanics\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T15:46:50.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Views\\Mechanics\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Progetto_Adesso_Paolo\\Views\\Mechanics\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Views\\Mechanics\\Delete.cshtml",
+              "RelativeToolTip": "Progetto_Adesso_Paolo\\Views\\Mechanics\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T15:44:41.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "Progetto_Adesso_Paolo\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "Progetto_Adesso_Paolo\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T15:43:18.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "Progetto_Adesso_Paolo\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "Progetto_Adesso_Paolo\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T15:43:16.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Progetto_Adesso_Paolo\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Progetto_Adesso_Paolo\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAAADYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T15:39:37.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Progetto_Adesso_Paolo\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "Progetto_Adesso_Paolo\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAABoAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T15:37:27.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Views\\Mechanics\\Create.cshtml",
+              "RelativeDocumentMoniker": "Progetto_Adesso_Paolo\\Views\\Mechanics\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Views\\Mechanics\\Create.cshtml",
+              "RelativeToolTip": "Progetto_Adesso_Paolo\\Views\\Mechanics\\Create.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABQAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T15:32:13.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Progetto_Adesso_Paolo\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Progetto_Adesso_Paolo\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAB4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T15:31:54.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "MechanicViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Models\\MechanicViewModel.cs",
+              "RelativeDocumentMoniker": "Progetto_Adesso_Paolo\\Models\\MechanicViewModel.cs",
+              "ToolTip": "C:\\Users\\Test-01\\Desktop\\PAOLO ADESSO\\PROVA TEORICO PRATICA\\Officina Meccanica\\Progetto_Adesso_Paolo\\Models\\MechanicViewModel.cs",
+              "RelativeToolTip": "Progetto_Adesso_Paolo\\Models\\MechanicViewModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T15:31:42.787Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

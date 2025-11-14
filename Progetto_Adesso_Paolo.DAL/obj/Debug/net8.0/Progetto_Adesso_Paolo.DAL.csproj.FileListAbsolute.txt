@@ -1,0 +1,28 @@
+C:\Program Files\Notepadplus\VLC PlayNow\Progetto_Adesso_Paolo.DAL\bin\Debug\net8.0\Progetto_Adesso_Paolo.DAL.deps.json
+C:\Program Files\Notepadplus\VLC PlayNow\Progetto_Adesso_Paolo.DAL\bin\Debug\net8.0\Progetto_Adesso_Paolo.DAL.runtimeconfig.json
+C:\Program Files\Notepadplus\VLC PlayNow\Progetto_Adesso_Paolo.DAL\bin\Debug\net8.0\Progetto_Adesso_Paolo.DAL.dll
+C:\Program Files\Notepadplus\VLC PlayNow\Progetto_Adesso_Paolo.DAL\bin\Debug\net8.0\Progetto_Adesso_Paolo.DAL.pdb
+C:\Program Files\Notepadplus\VLC PlayNow\Progetto_Adesso_Paolo.DAL\obj\Debug\net8.0\Progetto_Adesso_Paolo.DAL.csproj.AssemblyReference.cache
+C:\Program Files\Notepadplus\VLC PlayNow\Progetto_Adesso_Paolo.DAL\obj\Debug\net8.0\Progetto_Adesso_Paolo.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Program Files\Notepadplus\VLC PlayNow\Progetto_Adesso_Paolo.DAL\obj\Debug\net8.0\Progetto_Adesso_Paolo.DAL.AssemblyInfoInputs.cache
+C:\Program Files\Notepadplus\VLC PlayNow\Progetto_Adesso_Paolo.DAL\obj\Debug\net8.0\Progetto_Adesso_Paolo.DAL.AssemblyInfo.cs
+C:\Program Files\Notepadplus\VLC PlayNow\Progetto_Adesso_Paolo.DAL\obj\Debug\net8.0\Progetto_Adesso_Paolo.DAL.csproj.CoreCompileInputs.cache
+C:\Program Files\Notepadplus\VLC PlayNow\Progetto_Adesso_Paolo.DAL\obj\Debug\net8.0\Progetto_Adesso_Paolo.DAL.dll
+C:\Program Files\Notepadplus\VLC PlayNow\Progetto_Adesso_Paolo.DAL\obj\Debug\net8.0\refint\Progetto_Adesso_Paolo.DAL.dll
+C:\Program Files\Notepadplus\VLC PlayNow\Progetto_Adesso_Paolo.DAL\obj\Debug\net8.0\Progetto_Adesso_Paolo.DAL.pdb
+C:\Program Files\Notepadplus\VLC PlayNow\Progetto_Adesso_Paolo.DAL\obj\Debug\net8.0\Progetto_Adesso_Paolo.DAL.genruntimeconfig.cache
+C:\Program Files\Notepadplus\VLC PlayNow\Progetto_Adesso_Paolo.DAL\obj\Debug\net8.0\ref\Progetto_Adesso_Paolo.DAL.dll
+C:\Users\Test-01\Desktop\PAOLO ADESSO\PROVA TEORICO PRATICA\Officina Meccanica\Progetto_Adesso_Paolo.DAL\bin\Debug\net8.0\Progetto_Adesso_Paolo.DAL.deps.json
+C:\Users\Test-01\Desktop\PAOLO ADESSO\PROVA TEORICO PRATICA\Officina Meccanica\Progetto_Adesso_Paolo.DAL\bin\Debug\net8.0\Progetto_Adesso_Paolo.DAL.runtimeconfig.json
+C:\Users\Test-01\Desktop\PAOLO ADESSO\PROVA TEORICO PRATICA\Officina Meccanica\Progetto_Adesso_Paolo.DAL\bin\Debug\net8.0\Progetto_Adesso_Paolo.DAL.dll
+C:\Users\Test-01\Desktop\PAOLO ADESSO\PROVA TEORICO PRATICA\Officina Meccanica\Progetto_Adesso_Paolo.DAL\bin\Debug\net8.0\Progetto_Adesso_Paolo.DAL.pdb
+C:\Users\Test-01\Desktop\PAOLO ADESSO\PROVA TEORICO PRATICA\Officina Meccanica\Progetto_Adesso_Paolo.DAL\obj\Debug\net8.0\Progetto_Adesso_Paolo.DAL.csproj.AssemblyReference.cache
+C:\Users\Test-01\Desktop\PAOLO ADESSO\PROVA TEORICO PRATICA\Officina Meccanica\Progetto_Adesso_Paolo.DAL\obj\Debug\net8.0\Progetto_Adesso_Paolo.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Test-01\Desktop\PAOLO ADESSO\PROVA TEORICO PRATICA\Officina Meccanica\Progetto_Adesso_Paolo.DAL\obj\Debug\net8.0\Progetto_Adesso_Paolo.DAL.AssemblyInfoInputs.cache
+C:\Users\Test-01\Desktop\PAOLO ADESSO\PROVA TEORICO PRATICA\Officina Meccanica\Progetto_Adesso_Paolo.DAL\obj\Debug\net8.0\Progetto_Adesso_Paolo.DAL.AssemblyInfo.cs
+C:\Users\Test-01\Desktop\PAOLO ADESSO\PROVA TEORICO PRATICA\Officina Meccanica\Progetto_Adesso_Paolo.DAL\obj\Debug\net8.0\Progetto_Adesso_Paolo.DAL.csproj.CoreCompileInputs.cache
+C:\Users\Test-01\Desktop\PAOLO ADESSO\PROVA TEORICO PRATICA\Officina Meccanica\Progetto_Adesso_Paolo.DAL\obj\Debug\net8.0\Progetto_Adesso_Paolo.DAL.dll
+C:\Users\Test-01\Desktop\PAOLO ADESSO\PROVA TEORICO PRATICA\Officina Meccanica\Progetto_Adesso_Paolo.DAL\obj\Debug\net8.0\refint\Progetto_Adesso_Paolo.DAL.dll
+C:\Users\Test-01\Desktop\PAOLO ADESSO\PROVA TEORICO PRATICA\Officina Meccanica\Progetto_Adesso_Paolo.DAL\obj\Debug\net8.0\Progetto_Adesso_Paolo.DAL.pdb
+C:\Users\Test-01\Desktop\PAOLO ADESSO\PROVA TEORICO PRATICA\Officina Meccanica\Progetto_Adesso_Paolo.DAL\obj\Debug\net8.0\Progetto_Adesso_Paolo.DAL.genruntimeconfig.cache
+C:\Users\Test-01\Desktop\PAOLO ADESSO\PROVA TEORICO PRATICA\Officina Meccanica\Progetto_Adesso_Paolo.DAL\obj\Debug\net8.0\ref\Progetto_Adesso_Paolo.DAL.dll
